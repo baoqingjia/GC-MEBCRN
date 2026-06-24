@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Large local data
+data/
+*.npy
+!dataset/test.npy
+!dataset/testGT.npy
+*.npz
+*.mat
+*.h5
+*.hdf5
+
+# Training outputs
+runs/
+runs_*/
+runs*/
+log/
+result/
+*.log
+metrics.csv
+
+# Model weights/checkpoints
+checkpoint/*.pth
+checkpoint/*.pt
+*.pth
+*.pt
