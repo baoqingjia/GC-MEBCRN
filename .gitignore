@@ -7,6 +7,7 @@ data/
 *.npy
 !dataset/test.npy
 !dataset/testGT.npy
+!dataset/sampling_mask_test_*.npy
 *.npz
 *.mat
 *.h5
@@ -26,3 +27,9 @@ checkpoint/*.pth
 checkpoint/*.pt
 *.pth
 *.pt
+# Ship the supervised checkpoint referenced by the README reproduce command
+# so cloning the repo is enough to reproduce the listed metrics.
+!checkpoint/gc_mebcrn_supervised_r6_radial_gd_epoch150.pth
+
+# Local reference document
+water_fat_gc6.16.docx
